@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding My Quiet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Hanken+Grotesk:wght@100..900&family=Instrument+Serif:ital@0;1&family=Roboto+Flex:opsz,wght,wdth@14,100..1000,25..151&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas class="sky"></canvas>
+    <div class="grain"></div>
+
+    <section class="intro">
+
+        <div class="intro-dusk" aria-hidden="true"></div>
+
+        <div class="intro-orb" aria-hidden="true"></div>
+
+        <div class="intro-sparks" aria-hidden="true"></div>
+
+        <div class="intro-heartbeat" aria-hidden="true"></div>
+
+        <div class="hero thought">
+            <h1 class="hero-title">My head never really goes <em>quiet.</em></h1>
+            <p class="hero-sub typed">I keep telling everyone I'm <del>fine.</del> <span class="fix">just busy.</span></p>
+        </div>
+        <div class="scroll-cue thought"><i></i></div>
+
+        <div class="drift" aria-hidden="true">
+            <span class="drift-word">deadlines</span>
+            <span class="drift-word">emails</span>
+            <span class="drift-word">keep up</span>
+            <span class="drift-word">not enough</span>
+            <span class="drift-word">what if</span>
+            <span class="drift-word">tomorrow</span>
+            <span class="drift-word">sorry, busy</span>
+            <span class="drift-word">faster</span>
+            <span class="drift-word">3 unread</span>
+            <span class="drift-word">so tired</span>
+            <span class="drift-word">should</span>
+            <span class="drift-word">behind</span>
+            <span class="drift-word">more</span>
+            <span class="drift-word">later</span>
+            <span class="drift-word">catch up</span>
+            <span class="drift-word">fail?</span>
+            <span class="drift-word">notifications</span>
+            <span class="drift-word">everyone else</span>
+            <span class="drift-word">no time</span>
+            <span class="drift-word">overthinking</span>
+            <span class="drift-word">again</span>
+            <span class="drift-word">can't stop</span>
+            <span class="drift-word">02:14</span>
+            <span class="drift-word">hurry</span>
+            <span class="drift-word">almost</span>
+            <span class="drift-word">enough?</span>
+            <span class="drift-word drift-sentence">I should do more</span>
+            <span class="drift-word drift-sentence">how will I ever finish this?</span>
+            <span class="drift-word drift-sentence">just one more task</span>
+            <span class="drift-word drift-sentence">sleep can wait</span>
+            <span class="drift-word drift-sentence">why am I so slow?</span>
+            <span class="drift-word drift-sentence">everyone else is ahead</span>
+            <span class="drift-word drift-sentence">don't stop now</span>
+            <span class="drift-word drift-sentence">reply to that</span>
+            <span class="drift-word drift-sentence">what if I fail?</span>
+            <span class="drift-word drift-sentence">rest is for later</span>
+            <span class="drift-word drift-sentence">I'm not doing enough</span>
+            <span class="drift-word">deadline</span>
+            <span class="drift-word">late</span>
+            <span class="drift-word">faster</span>
+            <span class="drift-word">more</span>
+            <span class="drift-word">wake up</span>
+            <span class="drift-word">stress</span>
+            <span class="drift-word">can't sleep</span>
+            <span class="drift-word">notifications</span>
+            <span class="drift-word">focus</span>
+            <span class="drift-word">again</span>
+            <span class="drift-word">behind</span>
+            <span class="drift-word">exam</span>
+            <span class="drift-word">messages</span>
+            <span class="drift-word">pressure</span>
+            <span class="drift-word drift-sentence">you should be working</span>
+            <span class="drift-word drift-sentence">they're all ahead of you</span>
+            <span class="drift-word drift-sentence">one more hour</span>
+            <span class="drift-word drift-sentence">you're wasting time</span>
+            <span class="drift-word drift-sentence">why can't I keep up?</span>
+            <span class="drift-word drift-sentence">it's never enough</span>
+            <span class="drift-word drift-sentence">what are you even doing?</span>
+            <span class="drift-word drift-sentence">don't fall behind</span>
+        </div>
+
+        <p class="thought pressure log">Already behind.</p>
+        <p class="thought pressure log">Three deadlines this week.</p>
+        <p class="thought pressure log">Everyone else seems to keep up.</p>
+        <p class="thought pressure log">I'll never get all of this done.</p>
+        <p class="thought pressure log typed">There's no time to rest.</p>
+
+        <div class="pulse">
+            <span class="pulse-dot"></span>
+            <span class="pulse-label">Heart rate</span>
+            <span class="pulse-number">72</span>
+            <span class="pulse-unit">bpm</span>
+        </div>
+
+        <div class="portal">
+
+            <div class="portal-bg" aria-hidden="true"></div>
+            <div class="portal-stars" aria-hidden="true"></div>
+
+            <div class="breathe-bubbles" aria-hidden="true"></div>
+            <h2 class="pause-word"><em>Breathe.</em></h2>
+
+            <p class="pause-sub"><span class="sub-in">Slowly breathe in, deeply…</span> <span class="sub-out">and let it out.</span></p>
+        </div>
+    </section>
+
+    <section class="feather-story" data-mood="night" data-name="Letting go" aria-label="Letting go">
+        <div class="feather-light" aria-hidden="true"></div>
+        <div class="feather-dust" aria-hidden="true"></div>
+
+        <h2 class="feather-title">Finding my <em>quiet.</em></h2>
+
+        <div class="feather-lines">
+            <p class="feather-line">Rest was always the <em>last</em> thing on my list.</p>
+            <p class="feather-line">Only if there was time left. There never was.</p>
+            <p class="feather-line">Slowing down felt like falling <em>behind.</em></p>
+            <p class="feather-line">So I had to learn it. <em>Slowly.</em></p>
+            <p class="feather-line">This is my search for it. The small places where I learned to <em>breathe.</em></p>
+        </div>
+
+        <div class="feather-wrap" aria-hidden="true">
+            <svg class="feather" viewBox="0 0 120 360">
+                <defs>
+                    <linearGradient id="feather-fill" x1="0" y1="1" x2="0" y2="0">
+                        <stop offset="0%" stop-color="#ffffff" />
+                        <stop offset="55%" stop-color="#d9d1f8" />
+                        <stop offset="100%" stop-color="#aad7eb" />
+                    </linearGradient>
+                </defs>
+                <path class="feather-vane" />
+                <g class="feather-barbs"></g>
+                <path class="feather-shaft" />
+            </svg>
+        </div>
+
+        <div class="feather-ripple" aria-hidden="true"></div>
+        <p class="feather-final">It started small.<br> In my room, with <em>one song.</em></p>
+    </section>
+
+    <section class="chapter chapter-billie" data-layout="center" data-calm="1" data-mood="night" data-name="Music" data-frames="assets/video's/web-edited/frames/billie/" data-count="281">
+        <video class="chapter-video" src="assets/video's/web-edited/mp4/billie.mp4" muted playsinline
+            preload="auto"></video>
+        <canvas class="chapter-canvas"></canvas>
+
+        <div class="chapter-notes" aria-hidden="true">
+            <p class="note" data-at="0.04">Home, <em>finally.</em> My head was still running.</p>
+            <p class="note" data-at="0.21">Everything still felt loud. Even in here.</p>
+            <p class="note" data-at="0.39">I put my to-do list away. Just for <em>tonight.</em></p>
+            <p class="note" data-at="0.57">Then that one album. The one that always finds me.</p>
+            <p class="note" data-at="0.73">Headphones on. Phone face down. <del>Just one song.</del> Just one more.</p>
+            <p class="note" data-at="0.87">And slowly, it got a little <em>quieter.</em></p>
+        </div>
+
+        <div class="chapter-text">
+
+            <div class="equalizer" aria-hidden="true"></div>
+            <div class="chapter-intro">
+                <h2>Music turns the volume of my head <em>down.</em></h2>
+                <p>For a little while, the only voice I hear is someone else's.</p>
+            </div>
+
+            <div class="chapter-explain">
+                <p class="explain-big">My head is never really <em>silent.</em></p>
+                <p class="explain-text">There's always a to-do list, a message I still have to answer, a voice saying I'm behind. Music is the first thing that taught me I could press pause. It doesn't ask anything from me.</p>
+                <p class="explain-text">It felt strange to do nothing. Now it's how I start feeling like myself again.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="headphones" data-calm="1" data-mood="music" data-name="Music">
+        <canvas class="circle"></canvas>
+
+        <div class="hp-top">
+            <h2>Too <em>loud?</em></h2>
+        </div>
+
+        <p class="breathe-text">breathe in</p>
+
+        <div class="hp-bottom">
+            <p>This is what my head sounds like. Cover your ears and turn it down.</p>
+            <button class="start-button" disabled>Loading...</button>
+        </div>
+        <p class="quiet-text">You found your&nbsp;<em>quiet.</em></p>
+
+        <div class="keep-scrolling" aria-live="polite">
+            <p>Keep scrolling</p>
+            <span class="scroll-line" aria-hidden="true"></span>
+        </div>
+        <div class="cam-card"><video class="webcam" autoplay playsinline muted></video><canvas class="points"></canvas></div>
+
+        <p class="hp-hint">✋ Cover your ears with both hands</p>
+
+        <div class="alt-panel hp-alt">
+            <p class="alt-title">No camera? <em>No problem.</em></p>
+            <p class="alt-text">You can use your <kbd>space</kbd> bar instead. Hold it down: that's you covering your ears, and the noise slowly fades away. Keep holding until it's completely quiet.</p>
+            <button class="alt-hold">Hold to cover your ears</button>
+        </div>
+
+        <div class="hp-guide" role="dialog" aria-modal="true" aria-labelledby="hp-guide-title">
+            <div class="hp-guide-card">
+                <h3 id="hp-guide-title">Turn the noise <em>down.</em></h3>
+                <ol class="hp-guide-steps">
+                    <li><span>01</span>Turn your sound on. The noise in my head will slowly get louder.</li>
+                    <li><span>02</span>Allow your camera and sit back, so your head and shoulders are in view.</li>
+                    <li><span>03</span>Cover your ears with both hands, like you're wearing headphones.</li>
+                    <li><span>04</span>Hold it for a few seconds, and listen to what happens.</li>
+                </ol>
+                <p class="hp-guide-note">Your camera only looks at your hands. Nothing is saved or sent anywhere.<br>No camera? Then you can use your keyboard instead, we'll show you how.</p>
+
+                <div class="hp-guide-actions">
+                    <button class="hp-guide-start">Start <span aria-hidden="true">→</span></button>
+                    <p class="hp-guide-wait" aria-live="polite"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter" data-layout="split" data-calm="2" data-mood="books" data-name="Books" data-frames="assets/video's/web-edited/frames/boeken/" data-count="364">
+        <video class="chapter-video" src="assets/video's/web-edited/mp4/boeken.mp4" muted playsinline
+            preload="auto"></video>
+        <canvas class="chapter-canvas"></canvas>
+
+        <div class="chapter-dream dream-tint" aria-hidden="true"></div>
+        <div class="chapter-dream dream-haze" aria-hidden="true"></div>
+
+        <div class="chapter-notes" aria-hidden="true">
+            <p class="note" data-at="0.05">I left my laptop <em>closed</em> this morning.</p>
+            <p class="note" data-at="0.26">That book had been waiting for me for months.</p>
+            <p class="note" data-at="0.47">I kept saying I didn't have time to read.</p>
+            <p class="note" data-at="0.66">One chapter. Then another. I stopped counting.</p>
+            <p class="note" data-at="0.85">Somewhere along the way, my own thoughts went <em>quiet.</em></p>
+        </div>
+
+        <div class="chapter-object object-book" aria-hidden="true">
+            <div class="mini-book">
+                <div class="mini-pages"></div>
+                <div class="mini-cover"><span>Someone<br><em>else's</em><br>story.</span></div>
+            </div>
+        </div>
+
+        <div class="chapter-text">
+            <div class="chapter-intro">
+                <h2>In a story, nobody asks me to be <em>productive.</em></h2>
+                <p>One page in, and my own thoughts finally take a step back.</p>
+            </div>
+
+            <div class="chapter-spread" data-style="quote">
+                <p class="aside">I was only going to read <del>a little.</del> <span class="fix">until the end.</span></p>
+                <p class="spread-small">And I didn't feel guilty about it.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="books" data-calm="2" data-mood="books" data-name="Books">
+        <header class="moment-head">
+            <p class="moment-title">Watch my thoughts turn into <em>someone else's</em> story.</p>
+        </header>
+
+        <div class="book-side">
+            <div class="book-step step-worries">
+                <p class="book-side-text">These are the thoughts I carry around <em>all day.</em></p>
+            </div>
+            <div class="book-step step-read">
+                <p class="book-side-text">Now watch them slowly become <em>someone else's.</em></p>
+            </div>
+
+            <div class="book-step book-why">
+                <p class="why-loud">My thoughts don't disappear.</p>
+                <p class="why-quiet"><span>They</span> <span>just</span> <span>get</span> <span><em>quieter.</em></span></p>
+                <p class="book-why-text">For a while, I'm living in someone else's story instead of my own to-do list. That's why I read. Not to run away, but to come back with a calmer head.</p>
+            </div>
+        </div>
+
+        <div class="book">
+            <div class="book-cover" aria-hidden="true">
+                <div class="cover-front">
+                    <span class="cover-title">Someone<br><em>else's</em><br>story.</span>
+                </div>
+                <div class="cover-back"></div>
+            </div>
+            <div class="book-flutter" aria-hidden="true"></div>
+            <div class="page page-left">
+                <p class="line" data-story="In this world, the days had no names.">Already behind.</p>
+                <p class="line" data-story="Nobody here expected anything from her.">Three deadlines this week.</p>
+                <p class="line" data-story="She sat by the river and watched the light move.">Everyone else seems to keep up.</p>
+            </div>
+
+            <div class="book-leaf">
+                <div class="page page-right">
+                    <p class="line" data-story="The girl in the story simply walked, and that was enough.">Resting feels like losing.</p>
+                    <p class="line" data-story="Nobody was racing. Everyone moved at their own pace.">Not enough.</p>
+                    <p class="line" data-story="For a moment, I wasn't me. And it was quiet.">Too much.</p>
+                </div>
+                <div class="book-back" aria-hidden="true">
+                    <p class="back-quote">"Nothing happens in this book. <em>That's the point.</em>"</p>
+                    <p class="back-small">A story about a girl, a river and the light. Read it slowly.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="chapter" data-layout="over" data-calm="3" data-mood="memories" data-name="Memories" data-frames="assets/video's/web-edited/frames/memories/" data-count="316">
+        <video class="chapter-video" src="assets/video's/web-edited/mp4/memories.mp4" muted playsinline
+            preload="auto"></video>
+        <canvas class="chapter-canvas"></canvas>
+
+        <div class="chapter-dream dream-tint" aria-hidden="true"></div>
+        <div class="chapter-dream dream-haze" aria-hidden="true"></div>
+
+        <div class="chapter-notes" aria-hidden="true">
+            <p class="note" data-at="0.05">My friends asked if I wanted to come.</p>
+            <p class="note" data-at="0.26">My first answer was no. <del>Too much to do.</del></p>
+            <p class="note" data-at="0.47">I went anyway. Just for a little while.</p>
+            <p class="note" data-at="0.66">We laughed about nothing. I stayed until the end.</p>
+            <p class="note" data-at="0.85">And the next day, I had more energy than <em>all week.</em></p>
+        </div>
+
+        <div class="chapter-text">
+
+            <div class="chapter-spread" data-style="erase">
+                <p class="erase-line">I <span class="erase-word">almost</span> said <span class="erase-swap"><span class="erase-old">no.</span><span class="erase-new">yes.</span></span></p>
+                <p class="spread-small">Resting with people I love is still resting.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="memories" data-calm="3" data-mood="memories" data-name="Memories">
+        <header class="moment-head memories-head">
+            <p class="moment-title">Tap a memory to remember what it <em>meant.</em></p>
+        </header>
+
+        <div class="photo" data-story="Just a small break: a drink in the sun, some gossip with my friends. I almost stayed inside to work. Instead I came back with a clear head, ready to dive back in.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/terasje.jpg&quot;);"></div>
+                <p class="front-caption">drinks in the sun</p>
+            </div>
+        </div>
+        <div class="photo" data-story="I almost stayed home to work. I would have missed laughing until my stomach hurt. Afterwards, my head felt light again.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/comedia-show.jpg&quot;);"></div>
+                <p class="front-caption">comedy show</p>
+            </div>
+        </div>
+        <div class="photo" data-story="Instead of eating alone behind my laptop, we cooked together. A real break, around one table, not alone. That's what gave me energy again.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/samen-koken.jpg&quot;);"></div>
+                <p class="front-caption">cooking together</p>
+            </div>
+        </div>
+        <div class="photo" data-story="It was never about the score. It was about every bad throw, laughing together and just having fun. I'd have missed the best evening of my week.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/bowlen.jpg&quot;);"></div>
+                <p class="front-caption">bowling night</p>
+            </div>
+        </div>
+        <div class="photo" data-story="I almost didn't go, I was too busy. Then I went to the fair with my class anyway. For one evening we forgot everything, and that's what made it so good.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/kermis.jpg&quot;);"></div>
+                <p class="front-caption">the fair with my class</p>
+            </div>
+        </div>
+        <div class="photo" data-story="A day at the museum together, doing something completely different. I came home with new ideas. Being busy with something else can be rest too.">
+            <div class="photo-inner">
+                <div class="front-img" style="--img: url(&quot;assets/foto's memories /jpg/museum.jpg&quot;);"></div>
+                <p class="front-caption">museum day</p>
+            </div>
+        </div>
+
+        <svg class="memory-line" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-20 40 Q500 260 1020 40" pathLength="1" />
+        </svg>
+        <p class="album-title">Moments I want to <em>keep.</em></p>
+
+        <div class="memory-focus" aria-hidden="true"></div>
+        <p class="focus-text" aria-live="polite"></p>
+
+        <p class="memory-hint" aria-live="polite">Open three memories to keep going.</p>
+    </section>
+
+    <section class="chapter" data-layout="split-right" data-calm="4" data-mood="drawing" data-name="Drawing" data-frames="assets/video's/web-edited/frames/drawing/" data-count="176">
+        <video class="chapter-video" src="assets/video's/web-edited/mp4/drawing.mp4" muted playsinline
+            preload="auto"></video>
+        <canvas class="chapter-canvas"></canvas>
+
+        <div class="chapter-dream dream-tint" aria-hidden="true"></div>
+        <div class="chapter-dream dream-haze" aria-hidden="true"></div>
+
+        <div class="chapter-notes" aria-hidden="true">
+            <p class="note" data-at="0.05">Pencil, paper, no plan.</p>
+            <p class="note" data-at="0.28">Not for school. Not for anyone.</p>
+            <p class="note" data-at="0.52">The lines didn't have to be <em>right.</em></p>
+            <p class="note" data-at="0.78">I lost track of time, and for once that was okay.</p>
+        </div>
+
+        <div class="chapter-text">
+            <div class="chapter-intro">
+                <h2>Drawing is the one place where nothing has to be <em>right.</em></h2>
+                <p>No grades, no lines to stay in. Just my hand, moving slower than my thoughts.</p>
+            </div>
+
+            <div class="chapter-spread" data-style="hand" data-beside>
+                <p class="hand-line"><span>It's</span> <span>not</span> <del>good.</del> <span>perfect.</span><br><span>It's</span> <span>mine.</span></p>
+                <p class="spread-small">No one to impress. Not even myself.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="drawing" data-calm="4" data-mood="drawing" data-name="Drawing">
+
+        <div class="drawing-stage"></div>
+
+        <div class="drawing-top">
+            <h2 class="drawing-hint">Draw your own <em>flower.</em></h2>
+        </div>
+
+        <svg class="drawing-svg" viewBox="0 0 680 340">
+            <defs>
+
+                <linearGradient id="flower-ink" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f39aa6" />
+                    <stop offset="55%" stop-color="#f6b48a" />
+                    <stop offset="100%" stop-color="#7fc29b" />
+                </linearGradient>
+            </defs>
+
+            <defs>
+                <linearGradient id="art-sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f6d3e3" />
+                    <stop offset="45%" stop-color="#e6dcf6" />
+                    <stop offset="100%" stop-color="#d2e5f5" />
+                </linearGradient>
+                <radialGradient id="art-glow">
+                    <stop offset="0%" stop-color="#fff4d8" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#fff4d8" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="art-far" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#c9c1ee" />
+                    <stop offset="100%" stop-color="#ddd7f5" />
+                </linearGradient>
+                <linearGradient id="art-mid" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#bfe0cd" />
+                    <stop offset="100%" stop-color="#a5cfb8" />
+                </linearGradient>
+                <linearGradient id="art-near" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#94c8ab" />
+                    <stop offset="100%" stop-color="#74ad8f" />
+                </linearGradient>
+                <linearGradient id="art-pot" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f7cde0" />
+                    <stop offset="100%" stop-color="#dd94b7" />
+                </linearGradient>
+
+                <filter id="paint-soft" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="10" />
+                </filter>
+                <mask id="paint-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="680" height="340">
+                    <g class="paint-dabs" filter="url(#paint-soft)"></g>
+                </mask>
+            </defs>
+
+            <g class="coloring" aria-hidden="true">
+                <mask id="line-reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="680" height="340">
+                    <circle class="line-reveal-dot" cx="343" cy="260" r="0" fill="#fff" filter="url(#paint-soft)" />
+                </mask>
+                <g class="art-lines" mask="url(#line-reveal)">
+                    <rect class="art-paper" x="0" y="0" width="680" height="340" />
+                    <image class="art-line-image" href="assets/illustratie/illustratie-lege-vaas.svg" x="45.3" y="-101" width="589.4" height="589.4" />
+                </g>
+                <g class="art" mask="url(#paint-mask)">
+                    <rect fill="#f39aa6" x="0" y="0" width="680" height="340" />
+                    <image class="art-color-image" x="45.3" y="-101" width="589.4" height="589.4" />
+                </g>
+            </g>
+
+            <line class="progress-track" x1="220" y1="322" x2="460" y2="322" />
+            <line class="progress-ring" x1="220" y1="322" x2="460" y2="322" pathLength="1" />
+            <circle class="progress-dot" cx="220" cy="322" r="5" />
+
+            <g class="my-flower"></g>
+
+            <circle class="finger" r="8" cx="-20" cy="-20" />
+        </svg>
+
+        <div class="drawing-bottom">
+            <p class="drawing-help">Pinch to draw · make a fist to start over</p>
+            <p class="drawing-done">That's your <em>flower.</em> It doesn't have to be perfect.</p>
+            <p class="drawing-colored">Look at it <em>grow.</em> It didn't have to be perfect to be beautiful.</p>
+            <button class="start-button" disabled>Loading...</button>
+        </div>
+
+        <div class="keep-scrolling draw-keep" aria-live="polite">
+            <p>Keep scrolling</p>
+            <span class="scroll-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="alt-panel draw-alt">
+            <p class="alt-title">No camera? <em>No problem.</em></p>
+            <p class="alt-text">Draw with your mouse or finger: click and drag on the paper. Press <kbd>C</kbd> to start over.</p>
+        </div>
+
+        <div class="hp-guide draw-guide" role="dialog" aria-modal="true" aria-labelledby="draw-guide-title">
+            <div class="hp-guide-card">
+                <h3 id="draw-guide-title">Draw with your <em>hand.</em></h3>
+                <ol class="hp-guide-steps">
+                    <li><span>01</span>Allow your camera and hold one hand up in front of it.</li>
+                    <li><span>02</span>Pinch your thumb and index finger together to draw.</li>
+                    <li><span>03</span>Open your fingers to lift the pen.</li>
+                    <li><span>04</span>Make a fist to clear the paper and start over.</li>
+                </ol>
+                <p class="hp-guide-note">Your camera only looks at your hand. Nothing is saved or sent anywhere.<br>No camera? Then you can draw with your mouse instead, we'll show you how.</p>
+
+                <div class="hp-guide-actions">
+                    <button class="hp-guide-start">Start <span aria-hidden="true">→</span></button>
+                    <p class="hp-guide-wait" aria-live="polite"></p>
+                </div>
+            </div>
+        </div>
+        <div class="cam-card"><video class="webcam" autoplay playsinline muted></video><canvas class="points"></canvas></div>
+    </section>
+
+    <section class="end" data-calm="5" data-mood="quiet" data-name="The quiet">
+        <div class="end-zoom">
+            <video class="end-video" src="assets/video's/web-edited/mp4/einde.mp4" muted playsinline preload="auto"></video>
+
+            <div class="end-screen">
+
+                <div class="end-screen-color"></div>
+                <div class="end-inner">
+                    <div class="orb"></div>
+                    <h2>Where do <em>you</em> find your quiet?</h2>
+                    <p class="end-text">It's hard. I know. But you're allowed to rest. And you'll come back stronger.</p>
+
+                    <button class="again-button">Watch my quiet again</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="chapter-notes end-notes" aria-hidden="true">
+            <p class="note" data-at="0.02">Some days, I don't fix anything.</p>
+            <p class="note" data-at="0.15">I used to call those wasted days.</p>
+            <p class="note" data-at="0.28">Just me, my room, and nothing to prove.</p>
+            <p class="note" data-at="0.41">And for once, that felt like <em>enough.</em></p>
+            <p class="note" data-at="0.54">Rest isn't giving up. It's how I <em>keep going.</em></p>
+        </div>
+    </section>
+
+    <div class="popup">
+        <p class="popup-text"></p>
+        <button class="popup-close">OK</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrambleTextPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Draggable.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollToPlugin.min.js"></script>
+
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+    <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
